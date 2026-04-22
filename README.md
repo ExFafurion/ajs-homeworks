@@ -1,0 +1,1 @@
+![CI](https://github.com/ExFafurion/ajs-homeworks/actions/workflows/ci.yml/badge.svg)
